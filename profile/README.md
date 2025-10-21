@@ -1,4 +1,4 @@
-# 🏋️‍♂️ PitGrind: The Hybrid Fitness Revolution
+# 🏋️‍♂️ ThePitGrind: The Hybrid Fitness Revolution
 
 Welcome to **PitGrind**, where cutting-edge tech meets personalized coaching to redefine the athlete experience. Our MVP for **The Pit Grind Hybrid** is a powerhouse of strategic clarity and technical precision—built to inspire, engage, and evolve.
 
